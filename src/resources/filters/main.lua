@@ -189,6 +189,7 @@ import("./customnodes/theorem.lua")
 import("./customnodes/proof.lua")
 
 import("./layout/confluence.lua")
+import("./layout/gfm.lua")
 import("./layout/ipynb.lua")
 import("./layout/typst.lua")
 import("./layout/hugo.lua")
